@@ -1,0 +1,6 @@
+{
+  "name": "Owner Trading Console",
+  "description": "Owner Trading Console for BRC strategy supervision, account risk, trade replay, and intervention management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
